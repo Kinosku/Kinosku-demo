@@ -1,0 +1,2 @@
+# Kinosku-demo
+kino
