@@ -1,2 +1,3 @@
 # Kinosku-demo
 kino
+namuti
